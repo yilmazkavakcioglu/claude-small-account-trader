@@ -1,0 +1,13 @@
+{
+  "name": "small-account-trader",
+  "description": "Evidence-based day trading and scalping coach for small accounts: position sizing, risk-of-ruin simulation, pre-trade gate, trading journal analytics, backtest protocol and safe Claude + broker (MCP) workflows.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Yılmaz Kavakçıoğlu",
+    "url": "https://github.com/yilmazkavakcioglu"
+  },
+  "homepage": "https://github.com/yilmazkavakcioglu/claude-small-account-trader",
+  "repository": "https://github.com/yilmazkavakcioglu/claude-small-account-trader",
+  "license": "MIT",
+  "keywords": ["trading", "day-trading", "scalping", "small-account", "risk-management", "position-sizing", "backtesting", "trading-journal", "prop-firm", "claude-skill"]
+}

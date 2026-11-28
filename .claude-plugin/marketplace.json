@@ -1,0 +1,15 @@
+{
+  "name": "yilmaz-skills",
+  "description": "Claude skills by Yılmaz Kavakçıoğlu",
+  "owner": {
+    "name": "Yılmaz Kavakçıoğlu",
+    "url": "https://github.com/yilmazkavakcioglu"
+  },
+  "plugins": [
+    {
+      "name": "small-account-trader",
+      "source": "./",
+      "description": "Evidence-based day trading and scalping coach for small accounts: sizing, risk simulation, pre-trade gate, journal analytics, backtesting, safe broker workflows."
+    }
+  ]
+}

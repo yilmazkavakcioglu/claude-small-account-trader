@@ -1,0 +1,6 @@
+date,time,symbol,side,setup,entry,stop,exit,qty,multiplier,fees,followed_plan,emotion,notes
+2026-11-02,09:36,QQQ,long,ORB5,512.40,511.60,514.00,6,1,0.10,yes,calm,first candle green and above VWAP
+2026-11-02,10:12,AMD,short,VWAP-reject,148.20,148.90,148.95,10,1,0.10,no,fomo,entered before confirmation
+2026-11-03,09:41,MES,long,ORB5,6012.00,6006.00,6024.00,1,5,1.24,yes,calm,trend day
+2026-11-04,09:35,NVDA,long,ORB5,181.30,180.80,180.80,8,1,0.10,yes,calm,stopped out cleanly
+2026-11-04,11:20,NVDA,long,revenge,181.00,180.40,180.20,12,1,0.10,no,angry,size above plan after loss
