@@ -16,7 +16,7 @@
 
 ---
 
-> 97% of Brazilian day traders who kept going for 300+ days lost money. In a public contest, 4 of 6 frontier LLMs lost money trading crypto, mostly to fees from over-trading.
+> 97% of Brazilian day traders who kept going for 300+ days lost money. In a public contest, 4 of 6 frontier LLMs lost money trading crypto.
 > **This skill is built around those facts.** It turns Claude into the risk manager, coach and quant assistant that keeps a small account alive long enough to find a real edge.
 
 ## Why this skill
